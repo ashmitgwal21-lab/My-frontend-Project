@@ -66,7 +66,7 @@ body{
 
 .hero{
     height: 100vh;
-    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(/Bella-Vista/image/bellaold.jpg);
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(https://github.com/ashmitgwal21-lab/My-frontend-Project/blob/main/bella.jpg);
     margin-top: 80px;
     display: flex;
     align-items: center;
